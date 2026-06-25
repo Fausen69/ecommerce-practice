@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_URL = 'https://techstore-backend-8m5t.onrender.com';
+const API_URL = 'https://techstore-backend-8m5t.onrender.com/api';
 
 function App() {
   const [products, setProducts] = useState([]);
